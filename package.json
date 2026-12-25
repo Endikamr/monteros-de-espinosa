@@ -1,0 +1,21 @@
+{
+  "name": "monteros-de-espinosa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monteros de Espinosa: La Guardia de la Noche — Juego web/PWA 3D de supervivencia por oleadas ambientado en Espinosa de los Monteros (Burgos).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

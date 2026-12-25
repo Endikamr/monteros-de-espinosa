@@ -1,0 +1,27 @@
+{
+  "name": "Monteros de Espinosa: La Guardia de la Noche",
+  "short_name": "Monteros",
+  "description": "Juego 3D de supervivencia por oleadas ambientado en Espinosa de los Monteros (Burgos).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b1118",
+  "theme_color": "#0b1118",
+  "lang": "es",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
